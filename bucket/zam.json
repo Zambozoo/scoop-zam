@@ -1,16 +1,16 @@
 {
-    "version": "0.1.22",
+    "version": "0.1.23",
     "description": "The Zam programming language",
     "homepage": "https://github.com/Zambozoo/zam",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Zambozoo/zam/releases/download/v0.1.22/zam-v0.1.22-windows-amd64.zip",
-            "hash": "5ada5f74a2f48d7df81639f13810d6f1af22e7765a91a68cf1673dd422faf136"
+            "url": "https://github.com/Zambozoo/zam/releases/download/v0.1.23/zam-v0.1.23-windows-amd64.zip",
+            "hash": "57d943e383cc6c8fd4ba95eabea2e38b993fef8ce386233edfe4c94f60fbd163"
         },
         "arm64": {
-            "url": "https://github.com/Zambozoo/zam/releases/download/v0.1.22/zam-v0.1.22-windows-arm64.zip",
-            "hash": "37ef0c864c54f7e1462b168d0bd3652eac1d19d80526564f5303d1677b05b982"
+            "url": "https://github.com/Zambozoo/zam/releases/download/v0.1.23/zam-v0.1.23-windows-arm64.zip",
+            "hash": "e4a9f2102b5e179a010da017fab7a96d3a90c6a79d785b8425b694ad285b37ef"
         }
     },
     "bin": "zam.exe",
